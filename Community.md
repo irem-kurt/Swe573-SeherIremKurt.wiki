@@ -3,8 +3,17 @@
 * ### Purpose of the app: 
 > This project is like a bridge for people who offer or receive some services from each other. 
 
-* ### Working princle in a simple way:
+* ### Working principle in a simple way:
 > User spends money to get services and service providers get money as their services. 
+
+# Example Communities
+* **Frey Rowing Club** is an organization which provides environment for adults to do rowing. They use an external app only for reserving rowing time but communication platform is WhatsApp. It would ne nice to have all features together.
+
+* **Mentor Private Tutor** is a tutoring platform for k-12 students. It is currently operating in Facebook page. Teachers and students/or parents see the post. Mentor team provide the communication thought out a Facebook post. 
+
+* **Schengen Visa Application Group** is a Telegram group created for sharing experiencing in terms of Schengen Visa application. People can communicate in that group directly.
+
+
 
 ***
 
