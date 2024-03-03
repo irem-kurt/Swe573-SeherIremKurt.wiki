@@ -21,5 +21,5 @@ As a user, I want to search communities with a key words so that I can find the 
 
 ### User Page
 As a user, I want to see my followed communities and users and users that follow me in a collected page so that I can easily find them. 
-<img width="826" alt="user page" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/c6086462-89d9-4558-bc61-33fafb64f210">
 
+<img width="825" alt="user page" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/b09dfb92-9327-4dd8-9e15-34c9f591694d">
