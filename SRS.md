@@ -32,7 +32,8 @@ The requirements are consist of the following sections;
 * Users shall be able to search events by delivery time.
 * Users shall be able to search and filter communities.
 * Users shall not be able to search and filter posts.
-* Communities & Posts & Their Management
+
+### Communities & Posts & Their Management
 * Communities shall be private and public.
 * Communities shall have unique names.
 * Communities shall include posts with the post ids.
