@@ -11,4 +11,15 @@ As a registered user, I want to be able to login to the website so that I can st
 ### General feed
 As a user, I want to be able to see random communities with the name, pictures and number of members icon.
 
-<img width="883" alt="General Feed" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/861ac242-790a-4105-b152-9dc646576be2">
+<img width="823" alt="community feed" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/b46f03ee-78a3-440a-97d7-abd81ccf8232">
+
+
+### Search
+As a user, I want to search communities with a key words so that I can find the communities that I am interested in.
+
+<img width="870" alt="search" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/ffd5f78a-ffd0-4987-a200-ea3a9a747335">
+
+### User Page
+As a user, I want to see my followed communities and users and users that follow me in a collected page so that I can easily find them. 
+<img width="826" alt="user page" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/c6086462-89d9-4558-bc61-33fafb64f210">
+
