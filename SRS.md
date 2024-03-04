@@ -1,5 +1,5 @@
 ## Introduction
-
+This page is to document the functional requirements of Community specific information management system.
 
 The requirements are consist of the following sections;
 
