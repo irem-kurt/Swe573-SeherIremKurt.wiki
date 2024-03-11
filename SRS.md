@@ -20,14 +20,14 @@ The requirements are consist of the following sections;
 ### User Abilities
 8. Type of users shall be User, Moderator, Community builders.
 1. Community builders shall be the initial moderator but then they shall transfer moderation to the others if wanted.
-1. Moderators shall transfer ownership before they delete their account
-1. Moderator shall be able to remove a community member if the community member does not comply with the community rules
-1. Moderator shall be able to assign moderator role to various community members
+1. Moderators shall transfer ownership before they delete their account.
+1. Moderator shall be able to remove a community member if the community member does not comply with the community rules.
+1. Moderator shall be able to assign moderator role to various community members.
 1. Users shall have a profile page.
 1. Users shall have personal pictures.
 1. Users shall have their actual or nicknames.
 1. Users should be able to edit username, email and profile picture.
-1. User shall be able to create community with the following information: community name, short description, community picture, rules, creation date.
+1. A registered user shall be able to create community with the following information: unique community name, short description, privacy rules.
 1. User shall be able to post content.
 1. User can delete or edit her/his posts and comments
 1. Users shall be able to follow each other.
