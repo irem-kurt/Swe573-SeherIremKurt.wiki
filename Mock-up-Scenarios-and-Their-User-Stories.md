@@ -5,8 +5,7 @@ As a new user, I want to be able to create an account on the platform so that I 
 
 ### Login
 As a registered user, I want to be able to login to the website so that I can start using the system.
-
-<img width="917" alt="login" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/f9b5291b-150e-4d46-82a6-565c5df31841">
+<img width="732" alt="Screen Shot 2024-03-24 at 21 28 31" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/f568b012-37a6-48a8-801b-30564f283461">
 
 ### General feed
 As a user, I want to be able to see random communities with the name, pictures and number of members icon.
