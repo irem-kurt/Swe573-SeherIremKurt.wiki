@@ -1,4 +1,5 @@
 ## Use Case Diagrams
+<img width="483" alt="Screen Shot 2024-03-24 at 20 32 00" src="https://github.com/irem-kurt/Swe573-SeherIremKurt/assets/89161696/aed00440-b252-4869-a5db-a8617e07f976">
 
 
 ## Class diagram
